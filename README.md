@@ -1,2 +1,3 @@
-# lite-survey-tool-hmq2
+# Lite Survey Tool Hmq2
+
 A repository to test GitHub automation for issue management.
